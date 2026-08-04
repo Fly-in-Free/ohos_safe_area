@@ -1,5 +1,5 @@
 {
-  "name": "@oh_safe_area/SafeArea",
+  "name": "@feather/safe_area",
   "version": "1.0.0",
   "description": "Please describe the basic information.",
   "main": "Index.ets",

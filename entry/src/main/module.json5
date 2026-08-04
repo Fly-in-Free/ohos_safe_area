@@ -9,7 +9,6 @@
       "tablet",
       "2in1",
       "car",
-      "wearable",
       "tv"
     ],
     "deliveryWithInstall": true,
@@ -25,13 +24,14 @@
         "startWindowIcon": "$media:startIcon",
         "startWindowBackground": "$color:start_window_background",
         "exported": true,
+        "orientation": "auto_rotation",
         "skills": [
           {
             "entities": [
               "entity.system.home"
             ],
             "actions": [
-              "action.system.home"
+              "ohos.want.action.home"
             ]
           }
         ]

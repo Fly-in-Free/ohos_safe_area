@@ -1,13 +1,12 @@
 {
   "module": {
-    "name": "SafeArea",
+    "name": "safe_area",
     "type": "har",
     "deviceTypes": [
       "default",
       "tablet",
       "2in1",
       "car",
-      "wearable",
       "tv"
     ]
   }

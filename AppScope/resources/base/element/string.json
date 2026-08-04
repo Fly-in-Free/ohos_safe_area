@@ -2,7 +2,7 @@
   "string": [
     {
       "name": "app_name",
-      "value": "ohos_safe_area"
+      "value": "SafeArea"
     }
   ]
 }

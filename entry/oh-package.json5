@@ -6,7 +6,6 @@
   "author": "",
   "license": "",
   "dependencies": {
-    "@oh_safe_area/SafeArea": "../library"
+    "@feather/safe_area": "file:../safe_area",
   }
 }
-

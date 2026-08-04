@@ -1,13 +1,12 @@
 {
   "module": {
-    "name": "library_test",
+    "name": "safearea_test",
     "type": "feature",
     "deviceTypes": [
       "default",
       "tablet",
       "2in1",
       "car",
-      "wearable",
       "tv"
     ],
     "deliveryWithInstall": true,
